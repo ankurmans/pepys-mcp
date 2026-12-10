@@ -49,7 +49,7 @@ The first tool call opens an OAuth sign-in to your Pepys account. See [`skills/p
 | `get_transcription` | Fetch a job by `job_id`; set `wait_ms:25000` to long-poll short clips to completion in one call. |
 | `upload_file` | Upload local media (a `path` or `bytes_base64`) → a `file_ref` for `transcribe`. |
 | `list_transcriptions` | Recent jobs (id, status, title, minutes). |
-| `list_podcast_episodes` | Episodes of an RSS/Apple/Spotify feed, with `episode_guid`s. |
+| `list_podcast_episodes` | Episodes of an RSS or Apple Podcasts feed, with `episode_guid`s. |
 | `transcribe_podcast_feed` | Batch a whole feed (or latest N). Account entitlement required. |
 | `export_transcript` | Export SRT / VTT / TXT / MD / JSON. Word-level timing requires an account entitlement. (DOCX/PDF: use the web app.) |
 | `search_transcript` | Find a phrase in a long transcript → only the matching timestamped segments (no full-transcript context load). |
