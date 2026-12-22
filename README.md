@@ -30,6 +30,10 @@ Run it with `npx` (no global install):
 
 Optional env: `PEPYS_API_BASE` (defaults to `https://pepys.co/api/v1`).
 
+### VS Code extension
+
+Install [Pepys Transcribe](https://marketplace.visualstudio.com/items?itemName=pepys.pepys-transcribe) from the Visual Studio Marketplace. It registers the hosted server at `https://pepys.co/api/mcp`, and you sign in with your Pepys account. The source is in [`vscode/`](vscode).
+
 ### Claude Code plugin
 
 This repo also bundles a Claude Code plugin that points at the hosted OAuth connector (no API key needed):
