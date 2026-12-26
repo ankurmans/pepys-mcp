@@ -1,27 +1,32 @@
 {
-  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "pepys",
-  "version": "0.1.1",
-  "description": "Transcribe audio, video, and podcasts with Pepys directly from Claude Code – diarization, timed SRT/VTT captions, paste-a-link ingestion, and transcript search.",
+  "version": "0.2.0",
+  "description": "Transcribe audio, video and podcasts with Pepys, then turn the transcript into summaries, timed SRT or VTT captions, show notes, exact quotes or meeting action items.",
   "author": {
     "name": "Pepys",
     "email": "hello@pepys.co",
     "url": "https://pepys.co"
   },
-  "homepage": "https://pepys.co/developers",
+  "homepage": "https://pepys.co/mcp",
   "repository": "https://github.com/ankurmans/pepys-mcp",
   "license": "MIT",
   "keywords": [
     "transcription",
+    "transcribe",
     "audio",
     "video",
     "podcast",
-    "diarization",
-    "captions"
+    "captions",
+    "subtitles",
+    "srt",
+    "vtt",
+    "speaker-labels",
+    "meeting-notes",
+    "show-notes",
+    "interviews"
   ],
-  "skills": [
-    "./skills/pepys"
-  ],
+  "documentationUrl": "https://pepys.co/docs/integrations/chatgpt-and-claude-mcp",
+  "supportUrl": "https://pepys.co/support",
   "privacyPolicyUrl": "https://pepys.co/privacy",
-  "icon": "./.claude-plugin/icon.png"
+  "termsOfServiceUrl": "https://pepys.co/terms"
 }
